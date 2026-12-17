@@ -1,0 +1,12 @@
+[project]
+name = "re-06-directional-ablation"
+version = "0.1.0"
+description = "Three archive records and two readouts for Chapter 08"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.3.5"]
+
+[dependency-groups]
+dev = ["pytest==8.4.2"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
