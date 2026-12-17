@@ -1,19 +1,19 @@
 # Directional ablation · 定向消融
 
-**Representation Engineering · Chapter 08 · 投影后，信息去了哪里？**
+**AI-interpretability-by-hand · Chapter 08 · 投影后，信息去了哪里？**
 
 三个档案记录，两个坐标，两条看似相同的判断规则。我们将先用纸笔预测投影结果，再让 NumPy 逐行核对。
 
 Three archive records, two coordinates and two rules that agree on all three observations. Predict the projection by hand, then verify each row with NumPy.
 
-[双语跟写课 · Coding session](https://representation-engineering.chris02.chatgpt.site/#08-code) · [Git bundle · 七个教学版本](https://representation-engineering.chris02.chatgpt.site/labs/08.bundle)
+[双语跟写课 · Coding session](https://ai-interpretability-by-hand.chris02.chatgpt.site/#08-code) · [Git bundle · 七个教学版本](https://ai-interpretability-by-hand.chris02.chatgpt.site/labs/08.bundle)
 
 本仓库的 main 提供可直接运行的参考解。跟写课使用包含七个标签的 Git 历史。在一个新目录中运行以下命令打开完整练习。
 
 The main branch contains the runnable solution. For the video, clone the seven-checkpoint course bundle in a fresh directory. You can compare the buggy and corrected implementations with Git.
 
 ```bash
-curl -fL https://representation-engineering.chris02.chatgpt.site/labs/08.bundle -o 08.bundle
+curl -fL https://ai-interpretability-by-hand.chris02.chatgpt.site/labs/08.bundle -o 08.bundle
 git clone 08.bundle archive-lab
 cd archive-lab
 git tag --list
